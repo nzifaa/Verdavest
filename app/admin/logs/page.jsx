@@ -54,7 +54,7 @@ function Sidebar({ active }) {
   const navItems = [
     { key: 'dashboard', label: 'Dashboard', icon: <IconGrid />,  href: '/admin/dashboard' },
     { key: 'articles',  label: 'Articles',  icon: <IconFile />,  href: '/admin/articles'  },
-    { key: 'admins',    label: 'Admins',    icon: <IconUsers />, href: '/admin/admins'    },
+    { key: 'admins',    label: 'Admins',    icon: <IconUsers />, href: '/admin/profile'    },
   ];
   const handleLogout = () => {
     localStorage.removeItem('admin_token');
